@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">SnapBuy</string>
+    <string name="color_filter_prompt">Select Color</string>
+    <string name="currency_switch">Show prices in INR</string>
+</resources>
